@@ -94,7 +94,7 @@ een overzicht van de licenties die verlopen zou interessant zijn. Er is ook een 
 
 ### Bronnen
 
-https://www.smashingmagazine.com/2013/12/efficiently-simplifying-navigation-information-architecture/
-https://online.visual-paradigm.com/diagrams/templates/site-map-diagram/website-sitemap/
-(STARTER QUESTIONS FOR USER RESEARCH by sarah doody)[https://projects.iq.harvard.edu/files/harvarduxgroup/files/ux-research-guide-sample-questions-for-user-interviews.pdf]
+- [](https://www.smashingmagazine.com/2013/12/efficiently-simplifying-navigation-information-architecture/)
+- https://online.visual-paradigm.com/diagrams/templates/site-map-diagram/website-sitemap/
+- [STARTER QUESTIONS FOR USER RESEARCH by sarah doody](https://projects.iq.harvard.edu/files/harvarduxgroup/files/ux-research-guide-sample-questions-for-user-interviews.pdf)
 
