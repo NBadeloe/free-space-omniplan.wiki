@@ -1,4 +1,3 @@
-Analyseren
 
 ## briefing
 
