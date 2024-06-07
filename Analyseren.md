@@ -70,6 +70,8 @@ Om de wiki overzichtelijk te houden heb ik de interviews in een los document uit
 Link naar de doc(https://docs.google.com/document/d/1JeClPZDZY6EOuI4ogWPBGaHfMI-l7ZvyruNsz96OK54/edit?usp=sharing)
 ## 30 min UI/UX Onderzoek
 komt nog
+
+## Feedback sessies
 ### Bronnen
 
 (Efficiently Simplifying Navigation, Part 1: Information Architecture)[https://www.smashingmagazine.com/2013/12/efficiently-simplifying-navigation-information-architecture/]
