@@ -82,7 +82,6 @@ Menno, de projectmanager, kwam met het idee om tijdens de ontwerpfase wekelijks 
 3. **Transparantie:** De feedbacksessies zorgen voor transparantie in het ontwerpproces, waardoor teamleden op de hoogte blijven van de voortgang.
 4. **Betere Kwaliteit:** De voortdurende input van verschillende teamleden draagt bij aan een hogere kwaliteit van het eindproduct.
 
-### Conclusie
 
 De wekelijkse feedbacksessies, geïnitieerd door Menno, zijn een waardevolle aanvulling gebleken tijdens de ontwerpfase. Ze zorgen ervoor dat ontwerpen regelmatig worden geëvalueerd en verbeterd, wat leidt tot een efficiënter proces en betere resultaten.
 
@@ -91,6 +90,27 @@ De wekelijkse feedbacksessies, geïnitieerd door Menno, zijn een waardevolle aan
 ![image](https://github.com/NBadeloe/free-space-omniplan/assets/48018083/dcbc6e7a-d619-4f6f-b596-8f7bf9c44a7f)
 
 ## Sprint review
+
+OmniPlan houdt aan het einde van elke sprint (van twee weken) een sprint review. Tijdens deze review wordt de voortgang binnen het bedrijf gepresenteerd. Elke team volgt dezelfde structuur:
+
+1. **Wat stond er gepland voor de sprint?**
+2. **Wat is er behaald?**
+3. **Wat zijn de plannen voor de volgende sprint?**
+
+#### Werkwijze van de Sprint Reviews
+
+1. **Presentatie van Voortgang:** Elk team presenteert wat er gepland stond voor de sprint, wat er is behaald, en de plannen voor de volgende sprint.
+2. **Mijlpalen:** Eventuele behaalde mijlpalen worden gepresenteerd, zoals het behalen van een SOC 2-certificaat.
+3. **Deelname:** Alle teams en directieleden nemen deel aan de sprint review.
+
+#### Voordelen van Sprint Reviews
+
+1. **Transparantie:** De sprint reviews zorgen voor een transparant overzicht van de voortgang binnen het bedrijf.
+2. **Accountability:** Teams worden verantwoordelijk gehouden voor hun doelen en resultaten.
+3. **Motivatie:** Het presenteren van behaalde mijlpalen werkt motiverend voor het team en toont de impact van hun werk.
+4. **Planning en Vooruitblik:** Door de plannen voor de volgende sprint te bespreken, is iedereen op de hoogte van de toekomstige richting en prioriteiten.
+
+De sprint reviews bij OmniPlan zijn een essentieel onderdeel van het bedrijfsproces. Ze zorgen voor transparantie, bevorderen verantwoordelijkheid, en helpen bij het plannen van toekomstige sprints. De betrokkenheid van alle teams en directieleden benadrukt het belang van deze bijeenkomsten en zorgt voor een gemeenschappelijke focus en richting binnen het bedrijf.
 
 ![image](https://github.com/NBadeloe/free-space-omniplan/assets/48018083/a2d901d1-c31a-418b-9dc1-583e3e09f606)
 
@@ -118,8 +138,6 @@ DevOps biedt een apart programma binnen het platform dat wij gebruiken voor het 
 #### Plannen voor de Volgende Sprint
 
 Aan het einde van de retrospective bespreken we ook de plannen voor de volgende sprint. Deze plannen worden vastgelegd als user stories en toegevoegd aan het sprintboard. Dit zorgt ervoor dat het team een duidelijke richting heeft en goed voorbereid is voor de komende sprint.
-
-### Conclusie
 
 Het houden van retrospectives is een cruciaal onderdeel van het sprintproces. Het stelt teams in staat om te reflecteren op hun prestaties, verbeterpunten te identificeren, en actie te ondernemen om hun werkwijze te optimaliseren. Door de integratie met DevOps kunnen deze inzichten direct worden omgezet in concrete taken, wat bijdraagt aan een continue verbetering van het ontwikkelproces.
 
