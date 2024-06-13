@@ -65,9 +65,29 @@ wat vindt u van het product?
 
 Om de wiki overzichtelijk te houden heb ik de interviews in een los document uitgetypt. 
 Link naar de doc(https://docs.google.com/document/d/1JeClPZDZY6EOuI4ogWPBGaHfMI-l7ZvyruNsz96OK54/edit?usp=sharing)
-## 30 min UI/UX Onderzoek
-komt nog
 
+## 30 min UI/UX Onderzoek
+### Onderzoek naar het Onderdeel voor Ontwerp
+
+Ik heb ervoor gekozen om 30 minuten onderzoek te doen naar het onderdeel dat ik zou gaan ontwerpen. Dit deed ik zodat ik de best practices over het onderwerp kon analyseren.
+
+#### Werkwijze en Redenen
+
+1. **Tijdslimiet van 30 Minuten:** Door een tijdslimiet in te stellen, zorgde ik ervoor dat ik niet te lang bezig was met onderzoek. Dit hielp me om efficiënt te blijven en me te concentreren op de meest relevante informatie.
+2. **Analyse van Best Practices:** Het doel van het onderzoek was om de best practices te identificeren en te begrijpen, zodat ik deze kon toepassen in mijn ontwerp.
+3. **Kritische Benadering:** De tijdslimiet hielp me ook om kritisch te blijven over de informatie die ik gebruikte. Ik selecteerde alleen de meest bruikbare en betrouwbare bronnen.
+
+#### Voordelen van deze Aanpak
+
+1. **Efficiëntie:** Door een beperkte tijd voor onderzoek te hanteren, kon ik sneller overgaan tot de ontwerpfase.
+2. **Gerichte Informatie:** Een korte, gerichte onderzoekssessie zorgde ervoor dat ik alleen de belangrijkste en meest relevante best practices identificeerde.
+3. **Focus:** De tijdslimiet dwong me om gefocust te blijven en niet te verzanden in onnodige details.
+4. **Kritische Evaluatie:** Het beperkte onderzoekstijd zorgde ervoor dat ik kritisch moest evalueren welke informatie echt van waarde was voor mijn ontwerp.
+
+
+Het instellen van een tijdslimiet van 30 minuten voor het onderzoek naar het te ontwerpen onderdeel bleek een effectieve strategie. Het hielp me om efficiënt te werken, me te concentreren op de meest relevante best practices, en kritisch te blijven over de gebruikte informatie. Deze aanpak zorgde voor een betere balans tussen onderzoek en uitvoering, wat resulteerde in een kwalitatief hoogwaardig ontwerp.
+
+[link naar document](https://docs.google.com/document/d/1zDm6ImqzomQ5dzCaUA5ipMF6jkMUcyAIu-6SbQ79nGU/edit?usp=sharing)
 ## Feedback sessies
 
 ### Bronnen
