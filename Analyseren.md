@@ -19,20 +19,17 @@ money view
 adviesroute:
 financiële planning
 
-### Geleverde uml
-
-
 ## Website sitemap
 
 Ik ben na de briefing begonnen met het maken van een website site map. Dit wordt ook wel een navigation model of interactive overview model genoemd. 
 website site map gemaakt, na feedback:
-maak 2 versies voor variatie
-inloggen uit scope
-homepage wordt organisatie
-aanmaken voor organisatie page 
-Form fields:
-gebruiker-> voornaam, achternaam, email
-organisatie seats veld(option)
+* maak 2 versies voor variatie
+* inloggen uit scope
+* homepage wordt organisatie
+* aanmaken voor organisatie page 
+* Form fields:
+* gebruiker-> voornaam, achternaam, email
+* organisatie seats veld(option)
 
 
 Feedback versie 2(matthijs):
@@ -72,6 +69,7 @@ Link naar de doc(https://docs.google.com/document/d/1JeClPZDZY6EOuI4ogWPBGaHfMI-
 komt nog
 
 ## Feedback sessies
+
 ### Bronnen
 
 (Efficiently Simplifying Navigation, Part 1: Information Architecture)[https://www.smashingmagazine.com/2013/12/efficiently-simplifying-navigation-information-architecture/]
