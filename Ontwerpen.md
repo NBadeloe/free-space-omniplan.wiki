@@ -29,3 +29,10 @@ Het maken van variaties op basis van feedback die in Figma-comments is gedocumen
 ![image](https://github.com/NBadeloe/free-space-omniplan/assets/48018083/aafd4b08-9f47-4893-a19f-5ab32c98fbcf)
 
 [link naar figma](https://www.figma.com/design/ci03RtyQyx0CH0kdxMrnCL/designs?node-id=0-1&t=YKZ135JDDRB0U1Na-1)
+
+## Ing grafiek
+
+![team wonen kleur ](https://github.com/NBadeloe/free-space-omniplan/assets/48018083/ad95894a-de3f-41bf-a322-81c557d3c760)
+De taak in de sprintboard
+
+
