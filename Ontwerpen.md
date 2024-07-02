@@ -36,3 +36,4 @@ Het maken van variaties op basis van feedback die in Figma-comments is gedocumen
 De taak in de sprintboard
 
 
+
