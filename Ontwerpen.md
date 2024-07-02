@@ -31,6 +31,9 @@ Het maken van variaties op basis van feedback die in Figma-comments is gedocumen
 [link naar figma](https://www.figma.com/design/ci03RtyQyx0CH0kdxMrnCL/designs?node-id=0-1&t=YKZ135JDDRB0U1Na-1)
 
 ## Ing grafiek
+Tijdens mijn tijd bij Team Wonen heb ik een ontwerpopdracht gekregen. De kleuren die werden gebruikt voor de grafiek waren niet goed zichtbaar door het kleurcontrast. Mijn opdracht was om een kleur te vinden die binnen de huisstijl past en ook goed zichtbaar is. Mijn werkwijze was om de kleur eerst te testen met de [WCAG Color Contrast Checker](https://webaim.org/resources/contrastchecker/). Als de score goed was, paste ik de kleur aan via de inspectietool om te zien hoe het er in de grafiek uitzag. Helaas is het originele document kwijtgeraakt, dus er is een vervangend document waarin enkele onderdelen ontbreken.
+
+[link naar document](https://docs.google.com/document/d/1wUkPjCd_QsRlBFnmR1Yy1X7D91VNk-phycb-BPG6Rn0/edit?usp=sharing)
 
 ![team wonen kleur ](https://github.com/NBadeloe/free-space-omniplan/assets/48018083/ad95894a-de3f-41bf-a322-81c557d3c760)
 De taak in de sprintboard
